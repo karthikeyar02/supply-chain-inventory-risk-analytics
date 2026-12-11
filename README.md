@@ -1,6 +1,11 @@
 
 # Supply Chain Inventory Risk Analytics
 
+
+## Executive Dashboard
+
+![Supply Chain Control Tower](dashboard.png)
+
 ## Project Overview
 An interactive Power BI dashboard designed to analyze inventory performance, identify stockout risks, evaluate supplier performance, and support data-driven replenishment planning.
 
